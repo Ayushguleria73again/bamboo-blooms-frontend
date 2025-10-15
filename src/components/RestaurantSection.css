@@ -1,0 +1,75 @@
+.restaurant {
+  border-radius: 15px;
+  padding: 60px 20px;
+  background-color: #e2e2e2;
+  text-align: center;
+}
+
+.restaurant h3 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.restaurant-intro {
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.menu-category {
+  margin-bottom: 3rem;
+}
+
+.menu-category h4 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.menu-swiper {
+  padding: 10px 0;
+}
+
+.dish {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  height: 100%;
+}
+
+.dish h5 {
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+}
+
+.dish p {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.restaurant-footer {
+  margin-top: 2rem;
+}
+
+.restaurant-footer button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background-color: #4b594b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.restaurant-footer button:hover {
+  background-color: #507852;
+}
+
+.note {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #888;
+}
